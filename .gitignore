@@ -1,0 +1,19 @@
+# Local inputs / outputs
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Optional private assets
+assets/*
+!assets/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Logs
+*.log
